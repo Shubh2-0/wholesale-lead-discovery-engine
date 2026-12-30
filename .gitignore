@@ -1,0 +1,19 @@
+# Secrets - never commit real API keys
+.env
+
+# Optional local headless browser binary (large, platform-specific)
+bin/
+
+# Runtime data, regenerated on startup
+data/*.db
+data/cache_retailers.json
+data/cache_retailers.txt
+
+# Your own private dataset (overrides data/sample_retailers.json)
+data/retailers.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
